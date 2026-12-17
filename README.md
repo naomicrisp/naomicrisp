@@ -5,7 +5,6 @@ Hi 👋 My name is Naomi!
 ---------------------------------
 
 * 🌍  I'm based in Brighton  & open to work in Spain!
-* ✉️  You can contact me at [naomicrisp2@gmail.com](mailto:naomicrisp2@gmail.com)
 * 🚀  My most recent project was [Kindr](http://kindr.netlify.app/): my final project at School of Code, an application to bring together communities by pairing volunteers with people seeking help. 
 * 🧠  I'm learning full stack web development with a focus on front-end and UI/UX
 * 🤝  I'm open to collaborating on anything! I'm particularly keen to build my design portfolio
